@@ -7,6 +7,7 @@ import { WalletProvider } from '@/context/WalletProvider'
 import { Header } from '@/components/layout/Header'
 import { Footer } from '@/components/layout/Footer'
 import { ThemeProvider } from '@/components/providers/ThemeProvider'
+import { Analytics } from '@vercel/analytics/next'
 
 const inter = Inter({
   subsets: ['latin'],
@@ -63,6 +64,7 @@ export default function RootLayout({
             <Footer />
           </WalletProvider>
         </ThemeProvider>
+        <Analytics />
       </body>
     </html>
   )
